@@ -3,7 +3,7 @@
 
 package:
   name: r-quadprog
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 22128dd6b08d3516c44ff89276719ad4fe46b36b23fdd585274fa3a93e7a49cd
 
 build:
-  number: 7
+  number: 8
   rpaths:
     - lib/R/lib/
     - lib/
